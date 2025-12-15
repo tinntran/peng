@@ -3,11 +3,22 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "files": ["dist"],
+  "main": "./dist/peng.umd.cjs",
+  "main": "./dist/peng.js",
+  "exports": {
+    ".": {
+      "require": "./dist/peng.umd.cjs",
+      "import": "./dist/peng.js"
+    }
+  },
   "scripts": {
-    "build": "tsc && vite build",
-    "preview": "vite preview"
+    "dev": "vite build",
+    "lint": "biome lint",
+    "build": "tsc && bun lint && vite build"
   },
   "devDependencies": {
+    "@biomejs/biome": "^2.3.8",
     "typescript": "~5.9.3",
     "vite": "^7.2.4"
   }
