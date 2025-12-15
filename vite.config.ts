@@ -5,10 +5,10 @@ export default defineConfig({
     lib: {
       entry: 'src/index.ts',
       name: 'Peng',
-      fileName: 'peng'
+      fileName: 'peng',
     },
     rollupOptions: {
-      external: ['src/**/*.test.ts']
+      external: ['src/**/*.test.ts'],
     }
   }
 })
