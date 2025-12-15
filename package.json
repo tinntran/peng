@@ -5,7 +5,7 @@
   "type": "module",
   "files": ["dist"],
   "main": "./dist/peng.umd.cjs",
-  "main": "./dist/peng.js",
+  "module": "./dist/peng.js",
   "exports": {
     ".": {
       "require": "./dist/peng.umd.cjs",
