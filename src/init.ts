@@ -1,6 +1,7 @@
+import { defaultNavigate } from './defaults'
 import { Present, Slide } from './elements'
 
-export default function init(present: Present | null) {
+export default function init(present: Present | null, navigationController = defaultNavigate) {
   console.log('(")> Peng!')
 
   customElements.define('p-present', Present)
@@ -10,5 +11,7 @@ export default function init(present: Present | null) {
   if (!present)
     return
 
-  present.renderSlide(0)
+  present.shown = 0
+
+  navigationController(present)
 }
