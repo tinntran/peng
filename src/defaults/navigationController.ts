@@ -7,7 +7,6 @@ export default function defaultNavigate(present: Present) {
     } else if (e.code === 'ArrowLeft' && present.shown > 0) {
       present.shown--
     }
-
   }
 
   const interactiveLayer = document.createElement('div')
